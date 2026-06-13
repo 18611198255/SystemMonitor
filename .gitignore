@@ -1,0 +1,15 @@
+# Build artifacts
+.build/
+DerivedData/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# IDE
+.xcodeproj/
+.idea/
+.vscode/
+
+# Temp
+/tmp/
